@@ -1,0 +1,1 @@
+allow vendor_app vendor_prop:property_service read;
